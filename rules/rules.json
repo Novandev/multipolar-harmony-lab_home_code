@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "rulings": [
+    {
+      "id": "PHR-1",
+      "family": "phrasing",
+      "date": "2026-12-29",
+      "session": "M01-P8",
+      "note": "Sentence/section shape, from R7 + R4/R10 (section = sentence).",
+      "rule": {
+        "min_sentence_bars": 2,
+        "max_sentence_bars": 8,
+        "min_sentences": 4,
+        "max_sentences": 8,
+        "min_total_bars": 16,
+        "max_total_bars": 32
+      }
+    },
+    {
+      "id": "CAD-1",
+      "family": "cadence",
+      "date": "2026-12-29",
+      "session": "M01-P8",
+      "note": "Cadence placement — R11's top evidence tier. Each sentence must CLOSE on its home key: the final bar carries a chord rooted on the sentence key's tonic.",
+      "rule": {
+        "cadence_required": true,
+        "cadence_position": "final_bar",
+        "cadence_roots_on_tonic": true
+      }
+    },
+    {
+      "id": "FLU-1",
+      "family": "fluctuation",
+      "date": "2026-12-29",
+      "session": "M01-P9",
+      "note": "Key-move legality across sentence boundaries and inside sentences. RMT may move mid-sentence; DMT mid-sentence allowed; PMT ONLY at a sentence boundary (the parallel flip re-colors the section, it does not decorate a bar).",
+      "rule": {
+        "rmt_inside_ok": true,
+        "dmt_mid_ok": true,
+        "pmt_boundary_only": true
+      }
+    },
+    {
+      "id": "VOC-1",
+      "family": "vocabulary",
+      "date": "2026-12-29",
+      "session": "M01-P9",
+      "note": "The v1 chord vocabulary (matches chords.QUALITY_INTERVALS) and borrow discipline per R12: a chord foreign to the sentence key but native to its parallel key MUST carry the explicit borrow marker (◦ for parallel-minor borrow, + for parallel-major borrow). Unmarked = violation 'unmarked borrowing suspected'.",
+      "rule": {
+        "allowed_qualities": ["maj", "min", "7", "m7", "maj7", "m7b5", "dim", "dim7", "sus2", "sus4", "6", "m6"],
+        "borrow_markers_required": true,
+        "borrow_marks": ["◦", "+"]
+      }
+    },
+    {
+      "id": "AMB-1",
+      "family": "ambiguity",
+      "date": "2026-12-29",
+      "session": "M01-P10",
+      "note": "Day-1 strictness: no unadjudicated events admitted. The ambiguity machinery (M04) will widen this by RULING, not by checker drift.",
+      "rule": {
+        "max_unadjudicated": 0,
+        "inject_ambiguity": false
+      }
+    }
+  ]
+}
