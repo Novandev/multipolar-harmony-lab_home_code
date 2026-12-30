@@ -1,0 +1,11 @@
+{
+  "blind_selection_seed": 300001,
+  "corpus_first_seed": 200001,
+  "corpus_last_seed": 205000,
+  "dev_split_first_seed": 200001,
+  "dev_split_last_seed": 201000,
+  "heldout_first_seed": 201001,
+  "heldout_last_seed": 202000,
+  "replay_check_seed": 200001,
+  "_provenance": "FROZEN 2026-12-29 (M03 P1), committed before any progression existed. Corpus: one progression per seed, 200001-205000 (5000). Blind set: the stratified picker at selection seed 300001 runs ONCE over the corpus ledger. Dev split per the BENCHMARK draft; M5 consumes it, M03 only records it."
+}
