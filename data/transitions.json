@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "costs": {
+    "RMT": 1,
+    "DMT-S": 3,
+    "DMT-D": 3,
+    "PMT": 5
+  },
+  "notes": "Hierarchy (RMT cheapest, PMT dearest) is THEORY and never moves (M02-P5). The two ratios 3 and 5 are exactly the two transition scalars R13 lets M5 calibrate (with B5) — a calibration sweep moves THESE, never the hierarchy, never the type set. No transition type outside {RMT, DMT-S, DMT-D, PMT} exists; a key change the lattice cannot type is illegal. Same-key adjacent sentences cost 0 (no transition event — R10: transitions happen BETWEEN sentences, and equal keys are no event)."
+}

@@ -1,0 +1,2106 @@
+{
+ "rule": "M02-P4 hand-set; see scripts/gen_emissions.py",
+ "table": {
+  "+A": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "C#maj": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "+A#": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+A#7": {
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2
+  },
+  "+A#m": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+A#m7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+A7": {
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2
+  },
+  "+Am": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Emaj": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+Am7": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Emaj": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+B": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "D#maj": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+B7": {
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2
+  },
+  "+Bm": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "F#maj": 2,
+   "F#min": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+Bm7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "F#maj": 2,
+   "F#min": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+C": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Emaj": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+C#": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+C#7": {
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2
+  },
+  "+C#m": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+C#m7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+C7": {
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2
+  },
+  "+Cm": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+Cm7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+D": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "F#maj": 2,
+   "F#min": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+D#": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+D#7": {
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+D#m": {
+   "A#maj": 2,
+   "A#min": 1,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+D#m7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+D7": {
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+Dm": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+Dm7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+E": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+E7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "+Em": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+Em7": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+F": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+F#": {
+   "A#maj": 2,
+   "A#min": 1,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+F#7": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+F#m": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "C#maj": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "+F#m7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "C#maj": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "+F7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+Fm": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+Fm7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+G": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "+G#": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "+G#7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2
+  },
+  "+G#m": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "D#maj": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+G#m7": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "D#maj": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "+G7": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2
+  },
+  "+Gm": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "+Gm7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "A": {
+   "Amaj": 2,
+   "Bmin": 1,
+   "C#min": 1,
+   "Dmaj": 2,
+   "Emaj": 1,
+   "F#min": 1
+  },
+  "A#": {
+   "A#maj": 2,
+   "Cmin": 1,
+   "D#maj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Gmin": 1
+  },
+  "A#6": {
+   "A#maj": 2,
+   "Cmin": 1,
+   "D#maj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Gmin": 1
+  },
+  "A#7": {
+   "Cmin": 1,
+   "D#maj": 2
+  },
+  "A#dim": {
+   "Bmaj": 1,
+   "G#min": 1
+  },
+  "A#dim7": {},
+  "A#m": {
+   "A#min": 2,
+   "C#maj": 1,
+   "D#min": 2,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "A#m6": {
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "A#m7": {
+   "A#min": 2,
+   "C#maj": 1,
+   "D#min": 2,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "A#m7b5": {
+   "Bmaj": 1,
+   "G#min": 1
+  },
+  "A#maj7": {
+   "A#maj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Gmin": 1
+  },
+  "A#sus2": {
+   "A#maj": 2,
+   "A#min": 2,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 1,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "A#sus4": {
+   "A#maj": 2,
+   "A#min": 2,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "D#min": 2,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "A6": {
+   "Amaj": 2,
+   "Bmin": 1,
+   "C#min": 1,
+   "Dmaj": 2,
+   "Emaj": 1,
+   "F#min": 1
+  },
+  "A7": {
+   "Bmin": 1,
+   "Dmaj": 2
+  },
+  "Adim": {
+   "A#maj": 1,
+   "Gmin": 1
+  },
+  "Adim7": {},
+  "Am": {
+   "Amin": 2,
+   "Cmaj": 1,
+   "Dmin": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Gmaj": 1
+  },
+  "Am6": {
+   "Emin": 1,
+   "Gmaj": 1
+  },
+  "Am7": {
+   "Amin": 2,
+   "Cmaj": 1,
+   "Dmin": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Gmaj": 1
+  },
+  "Am7b5": {
+   "A#maj": 1,
+   "Gmin": 1
+  },
+  "Amaj7": {
+   "Amaj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "F#min": 1
+  },
+  "Asus2": {
+   "Amaj": 2,
+   "Amin": 2,
+   "Bmin": 1,
+   "C#min": 1,
+   "Cmaj": 1,
+   "Dmaj": 2,
+   "Emaj": 1,
+   "Emin": 1,
+   "F#min": 1,
+   "Gmaj": 1
+  },
+  "Asus4": {
+   "Amaj": 2,
+   "Amin": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Dmaj": 2,
+   "Dmin": 2,
+   "Emin": 1,
+   "F#min": 1,
+   "Fmaj": 1,
+   "Gmaj": 1
+  },
+  "B": {
+   "Bmaj": 2,
+   "C#min": 1,
+   "D#min": 1,
+   "Emaj": 2,
+   "F#maj": 1,
+   "G#min": 1
+  },
+  "B6": {
+   "Bmaj": 2,
+   "C#min": 1,
+   "D#min": 1,
+   "Emaj": 2,
+   "F#maj": 1,
+   "G#min": 1
+  },
+  "B7": {
+   "C#min": 1,
+   "Emaj": 2
+  },
+  "Bdim": {
+   "Amin": 1,
+   "Cmaj": 1
+  },
+  "Bdim7": {},
+  "Bm": {
+   "Amaj": 1,
+   "Bmin": 2,
+   "Dmaj": 1,
+   "Emin": 2,
+   "F#min": 1,
+   "Gmaj": 1
+  },
+  "Bm6": {
+   "Amaj": 1,
+   "F#min": 1
+  },
+  "Bm7": {
+   "Amaj": 1,
+   "Bmin": 2,
+   "Dmaj": 1,
+   "Emin": 2,
+   "F#min": 1,
+   "Gmaj": 1
+  },
+  "Bm7b5": {
+   "Amin": 1,
+   "Cmaj": 1
+  },
+  "Bmaj7": {
+   "Bmaj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "G#min": 1
+  },
+  "Bsus2": {
+   "Amaj": 1,
+   "Bmaj": 2,
+   "Bmin": 2,
+   "C#min": 1,
+   "D#min": 1,
+   "Dmaj": 1,
+   "Emaj": 2,
+   "F#maj": 1,
+   "F#min": 1,
+   "G#min": 1
+  },
+  "Bsus4": {
+   "Amaj": 1,
+   "Bmaj": 2,
+   "Bmin": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Emaj": 2,
+   "Emin": 2,
+   "F#min": 1,
+   "G#min": 1,
+   "Gmaj": 1
+  },
+  "C": {
+   "Amin": 1,
+   "Cmaj": 2,
+   "Dmin": 1,
+   "Emin": 1,
+   "Fmaj": 2,
+   "Gmaj": 1
+  },
+  "C#": {
+   "A#min": 1,
+   "C#maj": 2,
+   "D#min": 1,
+   "F#maj": 2,
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "C#6": {
+   "A#min": 1,
+   "C#maj": 2,
+   "D#min": 1,
+   "F#maj": 2,
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "C#7": {
+   "D#min": 1,
+   "F#maj": 2
+  },
+  "C#dim": {
+   "Bmin": 1,
+   "Dmaj": 1
+  },
+  "C#dim7": {},
+  "C#m": {
+   "Amaj": 1,
+   "Bmaj": 1,
+   "C#min": 2,
+   "Emaj": 1,
+   "F#min": 2,
+   "G#min": 1
+  },
+  "C#m6": {
+   "Bmaj": 1,
+   "G#min": 1
+  },
+  "C#m7": {
+   "Amaj": 1,
+   "Bmaj": 1,
+   "C#min": 2,
+   "Emaj": 1,
+   "F#min": 2,
+   "G#min": 1
+  },
+  "C#m7b5": {
+   "Bmin": 1,
+   "Dmaj": 1
+  },
+  "C#maj7": {
+   "A#min": 1,
+   "C#maj": 2,
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "C#sus2": {
+   "A#min": 1,
+   "Bmaj": 1,
+   "C#maj": 2,
+   "C#min": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "F#maj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 1
+  },
+  "C#sus4": {
+   "A#min": 1,
+   "Amaj": 1,
+   "Bmaj": 1,
+   "C#maj": 2,
+   "C#min": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "F#maj": 2,
+   "F#min": 2,
+   "G#min": 1
+  },
+  "C6": {
+   "Amin": 1,
+   "Cmaj": 2,
+   "Dmin": 1,
+   "Emin": 1,
+   "Fmaj": 2,
+   "Gmaj": 1
+  },
+  "C7": {
+   "Dmin": 1,
+   "Fmaj": 2
+  },
+  "Cdim": {
+   "A#min": 1,
+   "C#maj": 1
+  },
+  "Cdim7": {},
+  "Cm": {
+   "A#maj": 1,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Fmin": 2,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "Cm6": {
+   "A#maj": 1,
+   "Gmin": 1
+  },
+  "Cm7": {
+   "A#maj": 1,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Fmin": 2,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "Cm7b5": {
+   "A#min": 1,
+   "C#maj": 1
+  },
+  "Cmaj7": {
+   "Amin": 1,
+   "Cmaj": 2,
+   "Emin": 1,
+   "Gmaj": 1
+  },
+  "Csus2": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Cmaj": 2,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Emin": 1,
+   "Fmaj": 2,
+   "Gmaj": 1,
+   "Gmin": 1
+  },
+  "Csus4": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Cmaj": 2,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Fmaj": 2,
+   "Fmin": 2,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "D": {
+   "Amaj": 1,
+   "Bmin": 1,
+   "Dmaj": 2,
+   "Emin": 1,
+   "F#min": 1,
+   "Gmaj": 2
+  },
+  "D#": {
+   "A#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "Fmin": 1,
+   "G#maj": 2,
+   "Gmin": 1
+  },
+  "D#6": {
+   "A#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "Fmin": 1,
+   "G#maj": 2,
+   "Gmin": 1
+  },
+  "D#7": {
+   "Fmin": 1,
+   "G#maj": 2
+  },
+  "D#dim": {
+   "C#min": 1,
+   "Emaj": 1
+  },
+  "D#dim7": {},
+  "D#m": {
+   "A#min": 1,
+   "Bmaj": 1,
+   "C#maj": 1,
+   "D#min": 2,
+   "F#maj": 1,
+   "G#min": 2
+  },
+  "D#m6": {
+   "A#min": 1,
+   "C#maj": 1
+  },
+  "D#m7": {
+   "A#min": 1,
+   "Bmaj": 1,
+   "C#maj": 1,
+   "D#min": 2,
+   "F#maj": 1,
+   "G#min": 2
+  },
+  "D#m7b5": {
+   "C#min": 1,
+   "Emaj": 1
+  },
+  "D#maj7": {
+   "A#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "Gmin": 1
+  },
+  "D#sus2": {
+   "A#maj": 1,
+   "A#min": 1,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "D#min": 2,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2,
+   "Gmin": 1
+  },
+  "D#sus4": {
+   "A#min": 1,
+   "Bmaj": 1,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 2,
+   "D#min": 2,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2,
+   "G#min": 2
+  },
+  "D6": {
+   "Amaj": 1,
+   "Bmin": 1,
+   "Dmaj": 2,
+   "Emin": 1,
+   "F#min": 1,
+   "Gmaj": 2
+  },
+  "D7": {
+   "Emin": 1,
+   "Gmaj": 2
+  },
+  "Ddim": {
+   "Cmin": 1,
+   "D#maj": 1
+  },
+  "Ddim7": {},
+  "Dm": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Dmin": 2,
+   "Fmaj": 1,
+   "Gmin": 2
+  },
+  "Dm6": {
+   "Amin": 1,
+   "Cmaj": 1
+  },
+  "Dm7": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Dmin": 2,
+   "Fmaj": 1,
+   "Gmin": 2
+  },
+  "Dm7b5": {
+   "Cmin": 1,
+   "D#maj": 1
+  },
+  "Dmaj7": {
+   "Amaj": 1,
+   "Bmin": 1,
+   "Dmaj": 2,
+   "F#min": 1
+  },
+  "Dsus2": {
+   "Amaj": 1,
+   "Amin": 1,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Dmaj": 2,
+   "Dmin": 2,
+   "Emin": 1,
+   "F#min": 1,
+   "Fmaj": 1,
+   "Gmaj": 2
+  },
+  "Dsus4": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Dmaj": 2,
+   "Dmin": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Gmaj": 2,
+   "Gmin": 2
+  },
+  "E": {
+   "Amaj": 2,
+   "Bmaj": 1,
+   "C#min": 1,
+   "Emaj": 2,
+   "F#min": 1,
+   "G#min": 1
+  },
+  "E6": {
+   "Amaj": 2,
+   "Bmaj": 1,
+   "C#min": 1,
+   "Emaj": 2,
+   "F#min": 1,
+   "G#min": 1
+  },
+  "E7": {
+   "Amaj": 2,
+   "F#min": 1
+  },
+  "Edim": {
+   "Dmin": 1,
+   "Fmaj": 1
+  },
+  "Edim7": {},
+  "Em": {
+   "Amin": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Dmaj": 1,
+   "Emin": 2,
+   "Gmaj": 1
+  },
+  "Em6": {
+   "Bmin": 1,
+   "Dmaj": 1
+  },
+  "Em7": {
+   "Amin": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Dmaj": 1,
+   "Emin": 2,
+   "Gmaj": 1
+  },
+  "Em7b5": {
+   "Dmin": 1,
+   "Fmaj": 1
+  },
+  "Emaj7": {
+   "Bmaj": 1,
+   "C#min": 1,
+   "Emaj": 2,
+   "G#min": 1
+  },
+  "Esus2": {
+   "Amaj": 2,
+   "Bmaj": 1,
+   "Bmin": 1,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Emaj": 2,
+   "Emin": 2,
+   "F#min": 1,
+   "G#min": 1,
+   "Gmaj": 1
+  },
+  "Esus4": {
+   "Amaj": 2,
+   "Amin": 2,
+   "Bmin": 1,
+   "C#min": 1,
+   "Cmaj": 1,
+   "Dmaj": 1,
+   "Emaj": 2,
+   "Emin": 2,
+   "F#min": 1,
+   "Gmaj": 1
+  },
+  "F": {
+   "A#maj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Dmin": 1,
+   "Fmaj": 2,
+   "Gmin": 1
+  },
+  "F#": {
+   "A#min": 1,
+   "Bmaj": 2,
+   "C#maj": 1,
+   "D#min": 1,
+   "F#maj": 2,
+   "G#min": 1
+  },
+  "F#6": {
+   "A#min": 1,
+   "Bmaj": 2,
+   "C#maj": 1,
+   "D#min": 1,
+   "F#maj": 2,
+   "G#min": 1
+  },
+  "F#7": {
+   "Bmaj": 2,
+   "G#min": 1
+  },
+  "F#dim": {
+   "Emin": 1,
+   "Gmaj": 1
+  },
+  "F#dim7": {},
+  "F#m": {
+   "Amaj": 1,
+   "Bmin": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Emaj": 1,
+   "F#min": 2
+  },
+  "F#m6": {
+   "C#min": 1,
+   "Emaj": 1
+  },
+  "F#m7": {
+   "Amaj": 1,
+   "Bmin": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Emaj": 1,
+   "F#min": 2
+  },
+  "F#m7b5": {
+   "Emin": 1,
+   "Gmaj": 1
+  },
+  "F#maj7": {
+   "A#min": 1,
+   "C#maj": 1,
+   "D#min": 1,
+   "F#maj": 2
+  },
+  "F#sus2": {
+   "A#min": 1,
+   "Amaj": 1,
+   "Bmaj": 2,
+   "C#maj": 1,
+   "C#min": 1,
+   "D#min": 1,
+   "Emaj": 1,
+   "F#maj": 2,
+   "F#min": 2,
+   "G#min": 1
+  },
+  "F#sus4": {
+   "Amaj": 1,
+   "Bmaj": 2,
+   "Bmin": 2,
+   "C#min": 1,
+   "D#min": 1,
+   "Dmaj": 1,
+   "Emaj": 1,
+   "F#maj": 2,
+   "F#min": 2,
+   "G#min": 1
+  },
+  "F6": {
+   "A#maj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Dmin": 1,
+   "Fmaj": 2,
+   "Gmin": 1
+  },
+  "F7": {
+   "A#maj": 2,
+   "Gmin": 1
+  },
+  "Fdim": {
+   "D#min": 1,
+   "F#maj": 1
+  },
+  "Fdim7": {},
+  "Fm": {
+   "A#min": 2,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 1,
+   "Fmin": 2,
+   "G#maj": 1
+  },
+  "Fm6": {
+   "Cmin": 1,
+   "D#maj": 1
+  },
+  "Fm7": {
+   "A#min": 2,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 1,
+   "Fmin": 2,
+   "G#maj": 1
+  },
+  "Fm7b5": {
+   "D#min": 1,
+   "F#maj": 1
+  },
+  "Fmaj7": {
+   "Amin": 1,
+   "Cmaj": 1,
+   "Dmin": 1,
+   "Fmaj": 2
+  },
+  "Fsus2": {
+   "A#maj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 1,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Fmaj": 2,
+   "Fmin": 2,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "Fsus4": {
+   "A#maj": 2,
+   "A#min": 2,
+   "C#maj": 1,
+   "Cmin": 1,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Fmaj": 2,
+   "Fmin": 2,
+   "G#maj": 1,
+   "Gmin": 1
+  },
+  "G": {
+   "Amin": 1,
+   "Bmin": 1,
+   "Cmaj": 2,
+   "Dmaj": 1,
+   "Emin": 1,
+   "Gmaj": 2
+  },
+  "G#": {
+   "A#min": 1,
+   "C#maj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2
+  },
+  "G#6": {
+   "A#min": 1,
+   "C#maj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2
+  },
+  "G#7": {
+   "A#min": 1,
+   "C#maj": 2
+  },
+  "G#dim": {
+   "Amaj": 1,
+   "F#min": 1
+  },
+  "G#dim7": {},
+  "G#m": {
+   "Bmaj": 1,
+   "C#min": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "F#maj": 1,
+   "G#min": 2
+  },
+  "G#m6": {
+   "D#min": 1,
+   "F#maj": 1
+  },
+  "G#m7": {
+   "Bmaj": 1,
+   "C#min": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "F#maj": 1,
+   "G#min": 2
+  },
+  "G#m7b5": {
+   "Amaj": 1,
+   "F#min": 1
+  },
+  "G#maj7": {
+   "Cmin": 1,
+   "D#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2
+  },
+  "G#sus2": {
+   "A#min": 1,
+   "Bmaj": 1,
+   "C#maj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 1,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2,
+   "G#min": 2
+  },
+  "G#sus4": {
+   "A#min": 1,
+   "Bmaj": 1,
+   "C#maj": 2,
+   "C#min": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "F#maj": 1,
+   "Fmin": 1,
+   "G#maj": 2,
+   "G#min": 2
+  },
+  "G6": {
+   "Amin": 1,
+   "Bmin": 1,
+   "Cmaj": 2,
+   "Dmaj": 1,
+   "Emin": 1,
+   "Gmaj": 2
+  },
+  "G7": {
+   "Amin": 1,
+   "Cmaj": 2
+  },
+  "Gdim": {
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "Gdim7": {},
+  "Gm": {
+   "A#maj": 1,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Gmin": 2
+  },
+  "Gm6": {
+   "Dmin": 1,
+   "Fmaj": 1
+  },
+  "Gm7": {
+   "A#maj": 1,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Gmin": 2
+  },
+  "Gm7b5": {
+   "Fmin": 1,
+   "G#maj": 1
+  },
+  "Gmaj7": {
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Emin": 1,
+   "Gmaj": 2
+  },
+  "Gsus2": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Bmin": 1,
+   "Cmaj": 2,
+   "Dmaj": 1,
+   "Dmin": 1,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Gmaj": 2,
+   "Gmin": 2
+  },
+  "Gsus4": {
+   "A#maj": 1,
+   "Amin": 1,
+   "Cmaj": 2,
+   "Cmin": 2,
+   "D#maj": 1,
+   "Dmin": 1,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Gmaj": 2,
+   "Gmin": 2
+  },
+  "\u25e6A": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "C#maj": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "\u25e6A#": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6A#7": {
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2
+  },
+  "\u25e6A#m": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6A#m7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6A7": {
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2
+  },
+  "\u25e6Am": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Emaj": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6Am7": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Emaj": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6B": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "D#maj": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6B7": {
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2
+  },
+  "\u25e6Bm": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "F#maj": 2,
+   "F#min": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6Bm7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "F#maj": 2,
+   "F#min": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6C": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Emaj": 2,
+   "Emin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6C#": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6C#7": {
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2
+  },
+  "\u25e6C#m": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6C#m7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6C7": {
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2
+  },
+  "\u25e6Cm": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6Cm7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6D": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "F#maj": 2,
+   "F#min": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6D#": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6D#7": {
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6D#m": {
+   "A#maj": 2,
+   "A#min": 1,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6D#m7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6D7": {
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6Dm": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6Dm7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6E": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6E7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "\u25e6Em": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6Em7": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6F": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6F#": {
+   "A#maj": 2,
+   "A#min": 1,
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 1,
+   "C#min": 2,
+   "D#maj": 2,
+   "D#min": 1,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6F#7": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6F#m": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "C#maj": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "\u25e6F#m7": {
+   "Amaj": 1,
+   "Amin": 2,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "C#maj": 2,
+   "C#min": 1,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 2,
+   "F#min": 1
+  },
+  "\u25e6F7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6Fm": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6Fm7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6G": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Bmaj": 2,
+   "Bmin": 1,
+   "Cmaj": 1,
+   "Cmin": 2,
+   "Dmaj": 1,
+   "Dmin": 2,
+   "Emaj": 2,
+   "Emin": 1,
+   "Gmaj": 1,
+   "Gmin": 2
+  },
+  "\u25e6G#": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Fmaj": 2,
+   "Fmin": 1,
+   "G#maj": 1,
+   "G#min": 2
+  },
+  "\u25e6G#7": {
+   "A#maj": 2,
+   "A#min": 1,
+   "C#maj": 1,
+   "C#min": 2
+  },
+  "\u25e6G#m": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "D#maj": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6G#m7": {
+   "Bmaj": 1,
+   "Bmin": 2,
+   "C#maj": 2,
+   "C#min": 1,
+   "D#maj": 2,
+   "D#min": 1,
+   "Emaj": 1,
+   "Emin": 2,
+   "F#maj": 1,
+   "F#min": 2,
+   "G#maj": 2,
+   "G#min": 1
+  },
+  "\u25e6G7": {
+   "Amaj": 2,
+   "Amin": 1,
+   "Cmaj": 1,
+   "Cmin": 2
+  },
+  "\u25e6Gm": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  },
+  "\u25e6Gm7": {
+   "A#maj": 1,
+   "A#min": 2,
+   "Cmaj": 2,
+   "Cmin": 1,
+   "D#maj": 1,
+   "D#min": 2,
+   "Dmaj": 2,
+   "Dmin": 1,
+   "Fmaj": 1,
+   "Fmin": 2,
+   "Gmaj": 2,
+   "Gmin": 1
+  }
+ },
+ "version": 1
+}
